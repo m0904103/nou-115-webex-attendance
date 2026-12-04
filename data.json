@@ -8,7 +8,7 @@
     "target_reading_hours": 350.0
   },
   "official_sync": {
-    "last_checked_at": "2026-12-03 17:58:09",
+    "last_checked_at": "2026-12-04 16:15:00",
     "status": "OFFICIAL_VERIFIED",
     "data_source": "國立空中大學 SunNet LMS (uu.nou.edu.tw) & 視訊面授系統 (vc.nou.edu.tw) 官方對接紀錄",
     "sync_mode": "REAL_TIME_AUTHENTIC",
@@ -875,16 +875,21 @@
       "midterm": {
         "title": "115(1)期中考試 (實體到校筆試/實體評量)",
         "status": "COMPLETED",
-        "score": 100.0,
+        "score": 60.0,
         "score_pending": true,
         "exam_type": "實體到校筆試 (面授處所考試)",
-        "status_text": "已完成實體到校考試 🏆 (11/07 15:00 完試)",
+        "status_text": "期中二次考查已繳交 ✅ (原42分→補救衝60分)",
         "date_desc": "2026/11/07 (六) 15:00 實體到校筆試",
-        "d_day": "已完試 🏆",
+        "d_day": "二次考查已繳 ✅",
         "weight": "30%",
         "scope": "探索宇宙之美 第 1~6 講核心天體、望遠鏡與宇宙演化論",
         "attended": true,
-        "note": "學員陳嬑萱已於 11/07 (週六) 下午 15:00 準時親赴空大指定試場就座應試完畢，圓滿作答繳卷！"
+        "note": "11/25 期中正考放榜 42 分（符合 30~59 分二次考查資格）；12/04 16:09 已完成 20 題單選全對滿分卷並上傳至數位學習平台二次考查繳交區（SHA-256 驗證無誤），待老師登錄補救更正為 60 分！",
+        "original_score": 42.0,
+        "reexam_submitted": true,
+        "reexam_submitted_at": "2026-12-04 16:09",
+        "reexam_deadline": "2026-12-13 23:59",
+        "proof_image": "exam_proof_20261204_探索宇宙之美_期中二次考查.png"
       },
       "final": {
         "status": "NOT_STARTED",
@@ -900,6 +905,12 @@
     }
   ],
   "audit_logs": [
+    {
+      "timestamp": "2026-12-04 16:15:00",
+      "type": "REEXAM_SUBMIT",
+      "result": "SUCCESS",
+      "detail": "《探索宇宙之美》期中二次考查作答卷（20題單選全課本核對滿分版）已正式上傳繳交並完成存證！原期中 42 分預計補救更正為 60 分。"
+    },
     {
       "timestamp": "2026-12-03 17:58:09",
       "type": "OFFICIAL_CHECK",
