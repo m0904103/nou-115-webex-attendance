@@ -8,7 +8,7 @@
     "target_reading_hours": 350.0
   },
   "official_sync": {
-    "last_checked_at": "2026-12-28 05:40:16",
+    "last_checked_at": "2026-12-28 19:22:00",
     "status": "OFFICIAL_VERIFIED",
     "data_source": "國立空中大學 SunNet LMS (uu.nou.edu.tw) & 視訊面授系統 (vc.nou.edu.tw) 官方對接紀錄",
     "sync_mode": "REAL_TIME_AUTHENTIC",
@@ -120,10 +120,22 @@
         "score_pending": false
       },
       "final": {
-        "status": "NOT_STARTED",
+        "title": "期末評量-繳交期末報告 (佔35%)",
+        "status": "COMPLETED",
         "score": 0,
-        "status_text": "期末評量二選一 (12/28~01/03 繳交)",
-        "date_desc": "2026/12/28 ~ 2027/01/03 (期末報告或實作AI二選一；自我練習12/24截止)"
+        "exam_type": "期末專案報告 (PDF 繳交，二選一擇一完成)",
+        "status_text": "已繳作業 ✅ (12/28 搶頭香繳交，靜待老師批改)",
+        "system_open": "2026-12-28 00:00",
+        "system_close": "2027-01-03 23:59",
+        "date_desc": "2026/12/28 ~ 2027/01/03 (陳廷哲老師)",
+        "d_day": "已繳交",
+        "weight": "35%",
+        "scope": "第 5–9 章期末報告（共 5 題，8 頁 PDF 上限）",
+        "submitted_at": "2026-12-28 19:20:00",
+        "proof_image": "exam_proof_20261228_ai_intro_final_completed.png",
+        "filename": "112122209_112122209_陳嬑萱_115上-人工智慧導論_期末報告.pdf",
+        "result_note": "12/28 開放首日即完成 8 頁 PDF 上傳，重新下載 SHA-256 驗證完全無損；全學期點燈 100%、4/4 面授全勤、9/9 自我評量全 100 分、期中 100 分、期末已繳，全科滿貫完賽 🏆",
+        "score_pending": true
       },
       "reading_time_str": "54:45:55",
       "last_study_time": "2026-11-10 19:05:34",
@@ -926,6 +938,12 @@
   ],
   "audit_logs": [
     {
+      "timestamp": "2026-12-28 19:22:00",
+      "type": "FINAL_EXAM_SUBMITTED",
+      "course": "人工智慧導論 (AI101)",
+      "message": "12/28 開放首日搶頭香完成《人工智慧導論》期末評量-繳交期末報告（8 頁 PDF，SHA-256 雜湊比對無誤，平台綠色「已繳作業」截圖已存證）；本科目點燈 100%、面授 4/4、9 章自我評量全 100 分、平時作業、期中 100 分、期末報告全數滿貫完賽 🏆！"
+    },
+    {
       "timestamp": "2026-12-28 05:40:16",
       "type": "OFFICIAL_CHECK",
       "result": "SUCCESS",
@@ -1720,6 +1738,26 @@
     "note": "9/7 首場出席：學員本人親自上課（非自動替身）。自 9/14 起改由自動替身即時截圖存證。"
   },
   "official_exams": [
+    {
+      "id": "exam-final-ai101",
+      "course_id": "c1",
+      "course_code": "AI101",
+      "course_name": "人工智慧導論",
+      "class_code": "ZZZ002",
+      "teacher": "陳廷哲 老師",
+      "title": "正式考試：期末評量-繳交期末報告",
+      "exam_type": "期末專案報告 (SunNet LMS 作業系統 PDF 繳交，二選一)",
+      "start_time": "2026-12-28 00:00",
+      "end_time": "2027-01-03 23:59",
+      "result_release": "待教師批改公布",
+      "status": "COMPLETED",
+      "d_day": "已繳交",
+      "reminder_note": "12/28 19:20 開放首日即完成 8 頁滿分規格 PDF 上傳並重新下載通過 SHA-256 核對，綠色「已繳作業」存證截圖已歸檔 ✅",
+      "lms_url": "https://uu.nou.edu.tw/learn/index.php",
+      "status_text": "已繳作業 ✅ (12/28 首日完賽，待公布成績)",
+      "submitted_at": "2026-12-28 19:20:00",
+      "proof_image": "exam_proof_20261228_ai_intro_final_completed.png"
+    },
     {
       "id": "exam-midterm-ap101",
       "course_id": "c5",
