@@ -8,7 +8,7 @@
     "target_reading_hours": 350.0
   },
   "official_sync": {
-    "last_checked_at": "2026-12-31 16:09:39",
+    "last_checked_at": "2027-01-01 01:18:02",
     "status": "OFFICIAL_VERIFIED",
     "data_source": "國立空中大學 SunNet LMS (uu.nou.edu.tw) & 視訊面授系統 (vc.nou.edu.tw) 官方對接紀錄",
     "sync_mode": "REAL_TIME_AUTHENTIC",
@@ -938,6 +938,12 @@
   ],
   "audit_logs": [
     {
+      "timestamp": "2027-01-01 01:18:02",
+      "type": "OFFICIAL_CHECK",
+      "result": "SUCCESS",
+      "detail": "排程查核完成：全 7 科 100% 綠燈，在線時數 350.0h，面授出席 24/28，作業 13/14 未繳交。"
+    },
+    {
       "timestamp": "2026-12-31 16:09:39",
       "type": "OFFICIAL_CHECK",
       "result": "SUCCESS",
@@ -990,12 +996,6 @@
       "type": "OFFICIAL_CHECK",
       "result": "SUCCESS",
       "detail": "排程查核完成：全 7 科 100% 綠燈，在線時數 350.0h，面授出席 24/28，作業 13/14 未繳交。"
-    },
-    {
-      "timestamp": "2026-12-28 19:22:00",
-      "type": "FINAL_EXAM_SUBMITTED",
-      "course": "人工智慧導論 (AI101)",
-      "message": "12/28 開放首日搶頭香完成《人工智慧導論》期末評量-繳交期末報告（8 頁 PDF，SHA-256 雜湊比對無誤，平台綠色「已繳作業」截圖已存證）；本科目點燈 100%、面授 4/4、9 章自我評量全 100 分、平時作業、期中 100 分、期末報告全數滿貫完賽 🏆！"
     }
   ],
   "cloud_guardian": {
