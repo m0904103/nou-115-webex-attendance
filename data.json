@@ -8,7 +8,7 @@
     "target_reading_hours": 350.0
   },
   "official_sync": {
-    "last_checked_at": "2027-01-02 05:37:17",
+    "last_checked_at": "2027-01-02 15:13:06",
     "status": "OFFICIAL_VERIFIED",
     "data_source": "國立空中大學 SunNet LMS (uu.nou.edu.tw) & 視訊面授系統 (vc.nou.edu.tw) 官方對接紀錄",
     "sync_mode": "REAL_TIME_AUTHENTIC",
@@ -938,6 +938,12 @@
   ],
   "audit_logs": [
     {
+      "timestamp": "2027-01-02 15:13:06",
+      "type": "OFFICIAL_CHECK",
+      "result": "SUCCESS",
+      "detail": "排程查核完成：全 7 科 100% 綠燈，在線時數 350.0h，面授出席 24/28，作業 13/14 未繳交。"
+    },
+    {
       "timestamp": "2027-01-02 05:37:17",
       "type": "OFFICIAL_CHECK",
       "result": "SUCCESS",
@@ -987,12 +993,6 @@
     },
     {
       "timestamp": "2026-12-30 05:44:49",
-      "type": "OFFICIAL_CHECK",
-      "result": "SUCCESS",
-      "detail": "排程查核完成：全 7 科 100% 綠燈，在線時數 350.0h，面授出席 24/28，作業 13/14 未繳交。"
-    },
-    {
-      "timestamp": "2026-12-29 22:05:19",
       "type": "OFFICIAL_CHECK",
       "result": "SUCCESS",
       "detail": "排程查核完成：全 7 科 100% 綠燈，在線時數 350.0h，面授出席 24/28，作業 13/14 未繳交。"
